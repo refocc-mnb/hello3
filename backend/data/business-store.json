@@ -1,0 +1,205 @@
+{
+  "users": {
+    "adfasdfasd": {
+      "username": "adfasdfasd"
+    },
+    "fasdfa": {
+      "username": "fasdfa"
+    },
+    "ada": {
+      "username": "ada"
+    },
+    "guest_131832ba5188abc998d19ce59a3b3ce443aeb09ec6e7f7b8": {
+      "username": "guest_131832ba5188abc998d19ce59a3b3ce443aeb09ec6e7f7b8",
+      "guest": true,
+      "created_at": 1778411556473
+    }
+  },
+  "sessions": {
+    "biz_fd3a33f76f9d3c944825bd53b2d3eaef18d4eeb8ac25f837": {
+      "session_id": "biz_fd3a33f76f9d3c944825bd53b2d3eaef18d4eeb8ac25f837",
+      "username": "adfasdfasd",
+      "created_at": 1778358705825,
+      "expires_at": 1778445105825
+    },
+    "biz_8b6acfa012d1e17b382e6a59e155a8c097635547e4c8f003": {
+      "session_id": "biz_8b6acfa012d1e17b382e6a59e155a8c097635547e4c8f003",
+      "username": "adfasdfasd",
+      "created_at": 1778386899337,
+      "expires_at": 1778473299337
+    },
+    "biz_7f1e3141f9a75c364f89ca13d326648ad45fb183799ccee7": {
+      "session_id": "biz_7f1e3141f9a75c364f89ca13d326648ad45fb183799ccee7",
+      "username": "fasdfa",
+      "created_at": 1778386917422,
+      "expires_at": 1778473317422
+    },
+    "biz_b9937318831d9bbc8a5f5c7d6510ae24406e64f320f47761": {
+      "session_id": "biz_b9937318831d9bbc8a5f5c7d6510ae24406e64f320f47761",
+      "username": "ada",
+      "created_at": 1778386934060,
+      "expires_at": 1778473334060
+    },
+    "biz_dffd4deabda6eb805fc77dd329025154e83ca993c6111eb6": {
+      "session_id": "biz_dffd4deabda6eb805fc77dd329025154e83ca993c6111eb6",
+      "username": "fasdfa",
+      "created_at": 1778386944352,
+      "expires_at": 1778473344352
+    },
+    "biz_ab6c820d6e1347ff2a93f22708a1ae3eabe793cdf20f4e5c": {
+      "session_id": "biz_ab6c820d6e1347ff2a93f22708a1ae3eabe793cdf20f4e5c",
+      "username": "ada",
+      "created_at": 1778387547721,
+      "expires_at": 1778473947721
+    },
+    "biz_0d1e729647867fb1546145b323c63cdb3d2aebc5e76667be": {
+      "session_id": "biz_0d1e729647867fb1546145b323c63cdb3d2aebc5e76667be",
+      "username": "ada",
+      "created_at": 1778387570698,
+      "expires_at": 1778473970698
+    },
+    "biz_28bacc56b5b752f2791f22092006a77d97e50d9c2b9ba7c7": {
+      "session_id": "biz_28bacc56b5b752f2791f22092006a77d97e50d9c2b9ba7c7",
+      "username": "fasdfa",
+      "created_at": 1778388719911,
+      "expires_at": 1778475119911
+    }
+  },
+  "statuses": {},
+  "categories": [
+    "流量包",
+    "设备扩展",
+    "VPN 套餐"
+  ],
+  "products": {
+    "vpn_month": {
+      "id": "vpn_month",
+      "name": "月付高级套餐",
+      "category": "VPN 套餐",
+      "price": 29,
+      "unit": "月",
+      "description": "300 GB 流量，最多 5 台设备。",
+      "stock": 997,
+      "status": "offline",
+      "badge": "热销",
+      "created_at": 1778425800000,
+      "updated_at": 1778414582017,
+      "delivery_type": "content",
+      "delivery_content": "",
+      "card_keys": []
+    },
+    "vpn_quarter": {
+      "id": "vpn_quarter",
+      "name": "季付高级套餐",
+      "category": "VPN 套餐",
+      "price": 79,
+      "unit": "季",
+      "description": "900 GB 流量，最多 5 台设备。",
+      "stock": 999,
+      "status": "offline",
+      "badge": "推荐",
+      "created_at": 1778425800000,
+      "updated_at": 1778414582017,
+      "delivery_type": "content",
+      "delivery_content": "",
+      "card_keys": []
+    },
+    "traffic_100": {
+      "id": "traffic_100",
+      "name": "100 GB 流量包",
+      "category": "流量包",
+      "price": 12,
+      "unit": "次",
+      "description": "立即叠加到当前账号，有效期随套餐。",
+      "stock": 500,
+      "status": "offline",
+      "badge": "",
+      "created_at": 1778425800000,
+      "updated_at": 1778414582017,
+      "delivery_type": "content",
+      "delivery_content": "",
+      "card_keys": []
+    },
+    "device_2": {
+      "id": "device_2",
+      "name": "增加 2 台设备",
+      "category": "设备扩展",
+      "price": 10,
+      "unit": "月",
+      "description": "将设备上限从 5 台扩展到 7 台。",
+      "stock": 200,
+      "status": "offline",
+      "badge": "",
+      "created_at": 1778425800000,
+      "updated_at": 1778414582017,
+      "delivery_type": "content",
+      "delivery_content": "",
+      "card_keys": []
+    }
+  },
+  "orders": {
+    "ord_10001": {
+      "id": "ord_10001",
+      "user": "admin",
+      "product_id": "vpn_month",
+      "product": "月付高级套餐",
+      "quantity": 1,
+      "amount": 29,
+      "status": "已支付",
+      "created_at": 1778415060000,
+      "updated_at": 1778415180000,
+      "paid_at": 1778415180000
+    },
+    "ord_10002": {
+      "id": "ord_10002",
+      "user": "vpn_user",
+      "product_id": "traffic_100",
+      "product": "100 GB 流量包",
+      "quantity": 1,
+      "amount": 12,
+      "status": "paid",
+      "created_at": 1778418120000,
+      "updated_at": 1778410157176,
+      "paid_at": 1778410157176,
+      "delivery_type": "content",
+      "delivery_content": "",
+      "delivery_status": "delivered",
+      "delivery_error": "",
+      "delivered_at": 1778410157176
+    },
+    "ord_4012c2adb1ad5ff320f20bdc04f626abac51ceaad4077ab0": {
+      "id": "ord_4012c2adb1ad5ff320f20bdc04f626abac51ceaad4077ab0",
+      "user": "fasdfa",
+      "product_id": "vpn_month",
+      "product": "月付高级套餐",
+      "quantity": 1,
+      "amount": 29,
+      "status": "paid",
+      "created_at": 1778410170351,
+      "updated_at": 1778410191148,
+      "paid_at": 1778410191148,
+      "delivery_type": "content",
+      "delivery_status": "delivered",
+      "delivery_content": "",
+      "delivery_error": "",
+      "delivered_at": 1778410191148
+    },
+    "ord_7b27f82ea4a8f4dfafbb8dad144aaa3d83b34cbcb7be8cc7": {
+      "id": "ord_7b27f82ea4a8f4dfafbb8dad144aaa3d83b34cbcb7be8cc7",
+      "user": "guest:guest_131832ba5188abc998d19ce59a3b3ce443aeb09ec6e7f7b8",
+      "product_id": "vpn_month",
+      "product": "月付高级套餐",
+      "quantity": 1,
+      "amount": 29,
+      "status": "pending",
+      "created_at": 1778411556473,
+      "updated_at": 1778411556473,
+      "paid_at": null,
+      "delivery_type": null,
+      "delivery_status": "pending",
+      "delivery_content": "",
+      "delivery_error": "",
+      "delivered_at": null
+    }
+  }
+}

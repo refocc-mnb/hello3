@@ -1,0 +1,35 @@
+{
+  "users": {
+    "admin": {
+      "username": "admin",
+      "password": "123456"
+    },
+    "adfasdfasd": {
+      "username": "adfasdfasd",
+      "password": "fasdfasdfafasad"
+    },
+    "fasdfa": {
+      "username": "fasdfa",
+      "password": "fasdfadf"
+    },
+    "ada": {
+      "username": "ada",
+      "password": "ada"
+    }
+  },
+  "sessions": {
+    "sid_1a54fcd4f7151fa5574e03696ffb5732ab8f6270bc7f52b0": {
+      "sid": "sid_1a54fcd4f7151fa5574e03696ffb5732ab8f6270bc7f52b0",
+      "username": "fasdfa",
+      "created_at": 1778388719839,
+      "expires_at": 1786164719839
+    },
+    "sid_debc7cd5ecc2a15bc6346475849117bfe2bb2fa22b25a567": {
+      "sid": "sid_debc7cd5ecc2a15bc6346475849117bfe2bb2fa22b25a567",
+      "username": "admin",
+      "created_at": 1778388835880,
+      "expires_at": 1786164835880
+    }
+  },
+  "codes": {}
+}

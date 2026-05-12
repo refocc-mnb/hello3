@@ -1,0 +1,11 @@
+{
+  "users": {
+    "admin": {
+      "username": "admin",
+      "password": "123456"
+    }
+  },
+  "sessions": {},
+  "states": {},
+  "codes": {}
+}
